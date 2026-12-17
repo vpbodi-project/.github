@@ -31,5 +31,3 @@ Our goal is to enable AI agents to dynamically shape their virtual embodiment ba
 vPBodi is currently in early development. The protocol specification, reference implementation, and developer tools are planned.
 
 <br clear="left"><br>
-
-#
