@@ -6,10 +6,19 @@ Our goal is to enable AI agents to dynamically shape their virtual embodiment ba
 
 #
 
-<img width="400" align="right" src="https://raw.githubusercontent.com/vpbodi-project/status/refs/heads/main/output/status.png?token=GHSAT0AAAAAAEUVE6STZY2CQPCCP2W2OYNQ2ZEE4QQ">
+<p align="right">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/vpbodi-project/status/main/output/status.png">
+    <img
+      src="https://raw.githubusercontent.com/vpbodi-project/status/main/output/status-light.png"
+      alt="Development Status"
+      width="400" align="right">
+  </picture>
+</p>
 
 ### Project status
-
 
 vPBodi is currently in early development. The protocol specification, reference implementation, and developer tools are planned.
 
