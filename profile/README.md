@@ -1,27 +1,24 @@
-# vPBodi
-
-**Intelligence takes shape.**
+## vPBodi
 
 vPBodi (Virtual Programmable Body) is an open-source initiative developing an open protocol for adaptive, expressive, and evolving AI avatars.
 
 Our goal is to enable AI agents to dynamically shape their virtual embodiment based on context, interactions, and user preferences.
 
-## Core principles
+#
 
-- **Adaptive** — Avatars evolve beyond static appearances.
-- **Declarative** — Agents describe what their avatar should become.
-- **Renderer-agnostic** — Independent of rendering engines and frameworks.
-- **Interoperable** — Designed for integration across applications and platforms.
-- **Open** — Built in public and designed for community contributions.
+<img width="400" align="right" src="https://raw.githubusercontent.com/vpbodi-project/status/refs/heads/main/output/status.png?token=GHSAT0AAAAAAEUVE6STZY2CQPCCP2W2OYNQ2ZEE4QQ">
 
-## Project status
+### Project status
+
 
 vPBodi is currently in early development. The protocol specification, reference implementation, and developer tools are planned.
 
-## Contributing
+<br clear="left">
 
-Ideas, feedback, and contributions are welcome. Help us shape the future of virtual AI embodiment.
+#
 
----
+<div align="center">
 
-*One identity.
+> *Artifical Intelligence takes shape.*
+
+</div>
