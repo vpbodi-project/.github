@@ -22,7 +22,7 @@ Our goal is to enable AI agents to dynamically shape their virtual embodiment ba
     <img
       src="https://raw.githubusercontent.com/vpbodi-project/status/main/output/status-light.png"
       alt="Development Status"
-      width="400" align="right">
+      width="450" align="right">
   </picture>
 </p>
 
